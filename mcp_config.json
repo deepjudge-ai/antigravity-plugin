@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "mcp": {
+      "url": "${DEEPJUDGE_MCP_URL}",
+      "variables": [
+        {
+          "name": "DEEPJUDGE_MCP_URL",
+          "title": "DeepJudge MCP server URL",
+          "description": "Paste the full HTTPS endpoint provided by your firm's DeepJudge administrator."
+        }
+      ],
+      "oauth": {
+        "clientId": "antigravity"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "deepjudge",
+  "displayName": "DeepJudge",
+  "version": "1.0.0",
+  "description": "Search your firm's documents, read source material, and run legal research tasks with DeepJudge.",
+  "author": {
+    "name": "DeepJudge",
+    "url": "https://www.deepjudge.ai"
+  },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Find examples in DeepJudge of management fee discounts granted to investors based on the size of their commitment.",
+    "Find side letters in DeepJudge that preserve sovereign immunity for state-owned investors.",
+    "Find most favoured nation (MFN) elections in DeepJudge and show how the sponsor responded to each one."
+  ]
+}
